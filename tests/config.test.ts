@@ -5,9 +5,9 @@ import { configIncomplete, forumConfig, themeCss } from '$lib/config';
 // defaults, repo fallback applied, theme compiled.
 describe('resolved config', () => {
 	it('merges the root forum.config.ts over defaults', () => {
-		expect(forumConfig.repo.owner).toBe('NotReeceHarris');
-		expect(forumConfig.repo.name).toBe('discussion-kit');
-		expect(forumConfig.site.name).toBe('Discussion Kit');
+		expect(forumConfig.repo.owner).toBe('damienfarine');
+		expect(forumConfig.repo.name).toBe('BLE_community_forum');
+		expect(forumConfig.site.name).toBe('Discuss the application of Bluetooth Low Energy beacons for animal research');
 		// default that forum.config.ts does not override
 		expect(forumConfig.content.articles.marker).toBe('<!-- dk:article -->');
 	});
