@@ -26,7 +26,7 @@ export default defineForumConfig({
 	repo: {
 		// Omit owner/name to auto-detect when building in GitHub Actions.
 		owner: 'damienfarine',
-		name: 'BlE_community_forum'
+		name: 'BLE_community_forum'
 	},
 
 	// Extra header links
