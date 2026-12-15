@@ -44,13 +44,13 @@ export default defineForumConfig({
 	},
 
 	admins: {
-		logins: ['NotReeceHarris'], // GitHub logins that get the admin badge
+		logins: ['damienfarine'], // GitHub logins that get the admin badge
 		badgeLabel: 'Admin'  // label shown next to admin usernames
 	},
 
 	// Custom badges shown next to usernames: label → GitHub logins
 	badges: {
-		'Moderator': ['NotDevenBriers'],
+		'Moderator': ['damienfarine'],
 		// 'Contributor': ['someuser', 'anotheruser']
 	},
 
