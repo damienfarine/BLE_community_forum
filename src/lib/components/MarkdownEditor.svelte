@@ -16,7 +16,7 @@
 	let dragging = $state(false);
 
 	// ⚠️ Replace with your actual Cloudflare Worker URL
-	const WORKER_UPLOAD_URL = 'floral-star-d500.damien-farine.workers.dev/upload';
+	const WORKER_UPLOAD_URL = 'https://floral-star-d500.damien-farine.workers.dev/upload';
 
 	async function showPreview() {
 		tab = 'preview';
