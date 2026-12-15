@@ -17,16 +17,16 @@ import { defineForumConfig } from './src/lib/config/schema';
  */
 export default defineForumConfig({
 	site: {
-		name: 'Discussion Kit',
-		description: 'A community forum powered by GitHub Discussions',
+		name: 'BLE Animal Research',
+		description: 'A community forum for researchers using Bluetooth Low Energy beacons to study animal movement and societies',
 		// logo: '💬',                        // emoji shown instead of the default icon
-		footer: 'Powered by GitHub Discussions'
+		footer: 'maintained by Damien Farine'
 	},
 
 	repo: {
 		// Omit owner/name to auto-detect when building in GitHub Actions.
-		owner: 'NotReeceHarris',
-		name: 'discussion-kit'
+		owner: 'damienfarine',
+		name: 'BlE_community_forum'
 	},
 
 	// Extra header links
