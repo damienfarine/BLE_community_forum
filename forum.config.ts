@@ -17,7 +17,7 @@ import { defineForumConfig } from './src/lib/config/schema';
  */
 export default defineForumConfig({
 	site: {
-		name: 'BLE Animal Research',
+		name: 'A forum to discuss the applications of Bluetooth Low Energy beacons in animal research',
 		description: 'A community forum for researchers using Bluetooth Low Energy beacons to study animal movement and societies',
 		// logo: '💬',                        // emoji shown instead of the default icon
 		footer: 'maintained by Damien Farine'
