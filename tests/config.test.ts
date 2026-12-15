@@ -7,7 +7,7 @@ describe('resolved config', () => {
 	it('merges the root forum.config.ts over defaults', () => {
 		expect(forumConfig.repo.owner).toBe('damienfarine');
 		expect(forumConfig.repo.name).toBe('BLE_community_forum');
-		expect(forumConfig.site.name).toBe('Discuss the application of Bluetooth Low Energy beacons for animal research');
+		expect(forumConfig.site.name).toBe('BLE Animal Research');
 		// default that forum.config.ts does not override
 		expect(forumConfig.content.articles.marker).toBe('<!-- dk:article -->');
 	});
