@@ -17,6 +17,7 @@
 
 	// ⚠️ Replace with your actual Cloudflare Worker URL
 	const WORKER_UPLOAD_URL = 'https://floral-star-d500.damien-farine.workers.dev/upload';
+    const MAX_FILE_SIZE = 25 * 1024 * 1024; // 25 MB
 
 	async function showPreview() {
 		tab = 'preview';
@@ -46,6 +47,10 @@
 
 		try {
 			for (const file of Array.from(files)) {
+				if (file.size > MAX_FILE_SIZE) {
+					throw new Error(`"${file.name}" exceeds the 25 MB limit.`);
+				}
+
 				const formData = new FormData();
 				formData.append('file', file);
 
@@ -125,7 +130,7 @@
 				<input
 					type="file"
 					multiple
-					accept=".png,.jpg,.jpeg,.gif,.webp,.stl,.step,.3mf,.zip,.bin"
+					accept=".png,.jpg,.jpeg,.gif,.webp,.svg,.pdf,.zip,.7z,.txt,.md,.stl,.3mf,.obj,.amf,.step,.stp,.iges,.igs,.f3d,.fcstd,.scad,.blend,.brep,.gcode,.bgcode,.bin,.hex,.uf2"
 					onchange={handleFileInput}
 					disabled={uploading}
 					class="hidden"
