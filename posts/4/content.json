@@ -1,0 +1,92 @@
+{
+	"id": "D_kwDOWT6hQc4AsLaI",
+	"number": 4,
+	"title": "Tracking migration and dispersal in large Australian honeyeaters",
+	"body": "I'm a postdoc working in the larger Farine Lab at the Australian National University, where quite a few of us are using BLE devices to study animal movement. More specifically, my work revolves around using smaller, <5g BLE tags to track the movements of migratory and nomadic passerines across several populations in eastern Australia. Our primary focal species are Noisy friarbirds and Red wattlebirds, and most of our tracking is centered on Canberra, but we also work with other large honeyeaters and other migratory passerines (e.g. Olive-backed orioles) at sites ranging from urban areas to farmlands to national parks. As part of this project, I've been helping Damien Farine to prototype and miniaturize a solar-powered version of our BLE tags (modeled by our birds below). Ultimately, these development efforts are aimed at expanding the species that can be tracked while also removing the time constraints that comes with a fixed battery life, thus opening the door to long-term studies of behaviors that can take months or years to play out.\n\n![Triptych_solar_BLE.png](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797466589839-Triptych_solar_BLE.png)\n",
+	"bodyHTML": "<p dir=\"auto\">I'm a postdoc working in the larger Farine Lab at the Australian National University, where quite a few of us are using BLE devices to study animal movement. More specifically, my work revolves around using smaller, &lt;5g BLE tags to track the movements of migratory and nomadic passerines across several populations in eastern Australia. Our primary focal species are Noisy friarbirds and Red wattlebirds, and most of our tracking is centered on Canberra, but we also work with other large honeyeaters and other migratory passerines (e.g. Olive-backed orioles) at sites ranging from urban areas to farmlands to national parks. As part of this project, I've been helping Damien Farine to prototype and miniaturize a solar-powered version of our BLE tags (modeled by our birds below). Ultimately, these development efforts are aimed at expanding the species that can be tracked while also removing the time constraints that comes with a fixed battery life, thus opening the door to long-term studies of behaviors that can take months or years to play out.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://camo.githubusercontent.com/eab04c3f4c9389cd394fa0436e40af3910f0c6672edcf7424dfeaa259508d452/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373436363538393833392d54726970747963685f736f6c61725f424c452e706e67\"><img src=\"https://camo.githubusercontent.com/eab04c3f4c9389cd394fa0436e40af3910f0c6672edcf7424dfeaa259508d452/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373436363538393833392d54726970747963685f736f6c61725f424c452e706e67\" alt=\"Triptych_solar_BLE.png\" data-canonical-src=\"https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797466589839-Triptych_solar_BLE.png\" style=\"max-width: 100%;\"></a></p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/4",
+	"createdAt": "2026-12-17T00:17:54Z",
+	"lastEditedAt": null,
+	"upvoteCount": 2,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "jklarevas",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/73348838?u=990750c39632846808571bb5c50be6b6425d1576&v=4",
+		"url": "https://github.com/jklarevas"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIX",
+		"name": "Introduce your project",
+		"slug": "introduce-your-project",
+		"emojiHTML": "<div>🙌</div>",
+		"description": "Tell us about how you're using BLE beacons in your research and how it's going!",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 0,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": []
+	}
+}

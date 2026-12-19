@@ -1,0 +1,92 @@
+{
+	"id": "D_kwDOWT6hQc4AsGYU",
+	"number": 1,
+	"title": "Find out more about our different tag types",
+	"body": "We're working hard to increase the availability of different tags that we have available to suit different species and projects. I've made a page on my website that has some basic information to start with. I'll work to update this as new options become available. If you have any questions, just write in the Q&A.\n\nHere's the webpage: https://sites.google.com/site/drfarine/ble-tags\n\nOn that page is a nice image of the different tag and mounting options that we're currently working with:\n\n![description](https://github.com/damienfarine/BLE_community_forum/blob/main/images/tags_2026_12.png?raw=true)",
+	"bodyHTML": "<p dir=\"auto\">We're working hard to increase the availability of different tags that we have available to suit different species and projects. I've made a page on my website that has some basic information to start with. I'll work to update this as new options become available. If you have any questions, just write in the Q&amp;A.</p>\n<p dir=\"auto\">Here's the webpage: <a href=\"https://sites.google.com/site/drfarine/ble-tags\" rel=\"nofollow\">https://sites.google.com/site/drfarine/ble-tags</a></p>\n<p dir=\"auto\">On that page is a nice image of the different tag and mounting options that we're currently working with:</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/damienfarine/BLE_community_forum/blob/main/images/tags_2026_12.png?raw=true\"><img src=\"https://github.com/damienfarine/BLE_community_forum/blob/main/images/tags_2026_12.png?raw=true\" alt=\"description\" style=\"max-width: 100%;\"></a></p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/1",
+	"createdAt": "2026-12-15T05:03:02Z",
+	"lastEditedAt": "2026-12-15T06:20:14Z",
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "damienfarine",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/2998012?u=8216bb53cbc9447dd47030c19fae5b7bcc4d6e56&v=4",
+		"url": "https://github.com/damienfarine"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIT",
+		"name": "Announcements",
+		"slug": "announcements",
+		"emojiHTML": "<div>📣</div>",
+		"description": "Updates from maintainers",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 0,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": []
+	}
+}

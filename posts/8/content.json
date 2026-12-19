@@ -1,0 +1,92 @@
+{
+	"id": "D_kwDOWT6hQc4AsPox",
+	"number": 8,
+	"title": "BLE tag with harness",
+	"body": "Hello everyone, \n\nI'm happy to share our current solution of adding a leg-loop harness to the BLE tags. We are using the CR1632 batteries with a casing made of a heat shrink tube + epoxy. The total tag + harness weight is approx. 3.5 g.\n\nThe left is an inelastic harness, and the right is an elastic harness made of silicone tubing. The line can be tied to the small eyelet at the end to form the leg loop (as illustrated by the green line). The harness size can be adjusted easily on the bird and overall it is quick to deploy.\n\n![BLE tags with harness.jpg](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797607796863-BLE_tags_with_harness.jpg)\n",
+	"bodyHTML": "<p dir=\"auto\">Hello everyone,</p>\n<p dir=\"auto\">I'm happy to share our current solution of adding a leg-loop harness to the BLE tags. We are using the CR1632 batteries with a casing made of a heat shrink tube + epoxy. The total tag + harness weight is approx. 3.5 g.</p>\n<p dir=\"auto\">The left is an inelastic harness, and the right is an elastic harness made of silicone tubing. The line can be tied to the small eyelet at the end to form the leg loop (as illustrated by the green line). The harness size can be adjusted easily on the bird and overall it is quick to deploy.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://camo.githubusercontent.com/8a733c3b24ff4c8e424565e358f2195edff0954f54cc96fa098ae5c0089034e2/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373630373739363836332d424c455f746167735f776974685f6861726e6573732e6a7067\"><img src=\"https://camo.githubusercontent.com/8a733c3b24ff4c8e424565e358f2195edff0954f54cc96fa098ae5c0089034e2/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373630373739363836332d424c455f746167735f776974685f6861726e6573732e6a7067\" alt=\"BLE tags with harness.jpg\" data-canonical-src=\"https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797607796863-BLE_tags_with_harness.jpg\" style=\"max-width: 100%;\"></a></p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/8",
+	"createdAt": "2026-12-18T15:37:13Z",
+	"lastEditedAt": "2026-12-18T15:46:05Z",
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "chanyingchi",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/62597100?u=466353429f85e4a66567d54d0db432b2c1e82ee3&v=4",
+		"url": "https://github.com/chanyingchi"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgJP",
+		"name": "Developments and solutions",
+		"slug": "developments-and-solutions",
+		"emojiHTML": "<div>🎱</div>",
+		"description": "Share information on a breakthrough and solutions that could help others",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 0,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": []
+	}
+}
