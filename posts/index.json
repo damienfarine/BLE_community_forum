@@ -1,0 +1,181 @@
+{
+	"archivedAt": "2026-12-26T21:24:43.440Z",
+	"discussions": [
+		{
+			"id": "D_kwDOWT6hQc4AsVYy",
+			"number": 9,
+			"title": "Tracking white-winged choughs in urban and non-urban habitats",
+			"body": "Hi everyone, I am Brendah Nyaguthii Nyagah, a PhD student in the Farine lab studying the non-breeding social behaviour of the white-winged choughs and the carry-over effects into the breeding season. I use the 4.6 g BLE tags with the CR20232 coin battery. With the data, I can estimate the home range area of the choughs and also measure their association rates across different seasons.\n\nAs the first PhD student in the lab, I started using the tags in 2024 by gluing them on the back of the choughs, but they did not last long. 50% of the tags fell off within the first three months, and hence, I was not able to answer the questions I intended to in my first season. This method of attachment may be convenient if you are only interested in short-term data collection. In the second season, I adopted the leg-loop harness method to deploy the tags as shown in Figure A below. The harness is made from Teflon ribbon with an elastic band inside. 20+ months later, the tags are still on the choughs and collecting data.\n\nSince I am interested in their social associations in different environments (urban and non-urban), we put up fixed commercial gateways in the nature reserves to collect data where phone or receiver coverage is limited. The locations for deployment are based on roosting sites, nesting sites during the breeding season, and areas where the choughs have been observed to gather and forage together. I deploy them 10 m above ground, and any chough with a tag that is within a 150 -m radius of the gateway can be detected. The gateways are charged using power banks, and I replace them every 10 days (see Figure B). The data is stored on a microSD card, and I save the data on the laptop in the field or replace the SD card with a blank one.\n\nThe casings for the BLE tags were made using the Blender 4.0 software. If you want to use similar casings for the tags, please contact me via email (Brendah.Nyagah@anu.edu.au), and I will send you the STL files. I am also happy to answer more questions in relation to deployment of the gateways in the field.\n\n![Harness and Gateway.png](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797827028538-Harness_and_Gateway.png)\n",
+			"createdAt": "2026-12-21T04:31:39Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "Brendah-NN",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/369702197?v=4",
+				"url": "https://github.com/Brendah-NN"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIX",
+				"name": "Introduce your project",
+				"slug": "introduce-your-project",
+				"emojiHTML": "<div>🙌</div>"
+			},
+			"comments": {
+				"totalCount": 1
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsPox",
+			"number": 8,
+			"title": "BLE tag with harness",
+			"body": "Hello everyone, \n\nI'm happy to share our current solution of adding a leg-loop harness to the BLE tags. We are using the CR1632 batteries with a casing made of a heat shrink tube + epoxy. The total tag + harness weight is approx. 3.5 g.\n\nThe left is an inelastic harness, and the right is an elastic harness made of silicone tubing. The line can be tied to the small eyelet at the end to form the leg loop (as illustrated by the green line). The harness size can be adjusted easily on the bird and overall it is quick to deploy.\n\n![BLE tags with harness.jpg](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797607796863-BLE_tags_with_harness.jpg)\n",
+			"createdAt": "2026-12-18T15:37:13Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "chanyingchi",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/62597100?u=466353429f85e4a66567d54d0db432b2c1e82ee3&v=4",
+				"url": "https://github.com/chanyingchi"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgJP",
+				"name": "Developments and solutions",
+				"slug": "developments-and-solutions",
+				"emojiHTML": "<div>🎱</div>"
+			},
+			"comments": {
+				"totalCount": 0
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsPl6",
+			"number": 7,
+			"title": "Javan Myna in Singapore",
+			"body": "Hi everyone! I am Ginny Chan from Nanyang Technological University in Singapore. We've been using the BLE tags to track Javan Myna  (Acridotheres javanicus) in Singapore. This species is invasive in Singapore, but actually it is listed as 'Vulnerable' in the IUCN Red List as it is under intense pressure of trapping for cage-bird trade in its native range of Java and Bali. We hope our work can provide useful information for managing the population in Singapore, and learn more about the movement ecology of these intelligent birds!\n\n![Grey-Red.jpg](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797606703774-Grey-Red.jpg)\n",
+			"createdAt": "2026-12-18T15:11:55Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "chanyingchi",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/62597100?u=466353429f85e4a66567d54d0db432b2c1e82ee3&v=4",
+				"url": "https://github.com/chanyingchi"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIX",
+				"name": "Introduce your project",
+				"slug": "introduce-your-project",
+				"emojiHTML": "<div>🙌</div>"
+			},
+			"comments": {
+				"totalCount": 0
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsNwz",
+			"number": 6,
+			"title": "Android compatibility and activity data",
+			"body": "Hi,\n\nI'm working on wild boar movement ecology and am considering BLE tags for several projects tracking wild boar in urban environments. I have two questions/ideas (wouldn't dare to claim them as 'requests';)):\n\n1. To what extent could the devices support alternative or complementary solutions to Find My? Could we add something similar for Android, such as an independent app that could be promoted for citizen science or among stakeholders active in the field (e.g. hunters and foresters in the wild boar case), to increase the number of detection nodes and coverage?\n\n2. Alongside location data, I'm also interested in activity data from accelerometers. Could future developments include collecting and retrieving other types of data, for example simple activity summaries calculated onboard?\n\nThanks for making BLE tags accessible and for starting this community!\n\nKevin Morelle",
+			"createdAt": "2026-12-17T21:33:17Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "morellek",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/38642291?u=2fe03a122f443250dfaacd5f8d8dd7ad0d21fd4a&v=4",
+				"url": "https://github.com/morellek"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIW",
+				"name": "Ideas and requests",
+				"slug": "ideas-and-requests",
+				"emojiHTML": "<div>💡</div>"
+			},
+			"comments": {
+				"totalCount": 2
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsMmN",
+			"number": 5,
+			"title": "Feral pigeons",
+			"body": "Hi all,\n\nI'm Bram Vanden Broecke, a postdoc affiliated with Ghent University and the University of Antwerp in Belgium. My research sits within disease and behavioural ecology and focuses on how individual host characteristics shape pathogen transmission.\n\nAt the moment I'm focussing on urban wildlife and pathogen transmission in the city, using the beautiful, and often misunderstood, feral pigeon as a model system.\n\nThe BLE tags allowed us follow the fine-scale movements of feral pigeons across Antwerp with great precision and detail over long periods, which has been amazing. So far we have tagged more than 90 pigeons and the tags are performing really well. While rock pigeons are famous for their homing ability, our results show that (in Antwerp at least) they mostly stick to their own square and rarely move away from it. This means contact between pigeons from different squares is probably quite uncommon which slows transmission.\n\nNext we're planning to trap and tag other common and less common urban birds with these tags. Hopefully this will help us uncover a hidden transmission network across the city and beyond.\n\nLooking forward to learning from everyone's experiences!\n\n\nBest,\nBram\n\n![1791384185-duif-met-rugzak-aan-klaar-om-terug-vrijgelaten-te-worden.jpg](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797502862625-1791384185-duif-met-rugzak-aan-klaar-om-terug-vrijgelaten-te-worden.jpg)\n",
+			"createdAt": "2026-12-17T10:21:33Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "Bram-Vanden-Broecke",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/135970801?v=4",
+				"url": "https://github.com/Bram-Vanden-Broecke"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIX",
+				"name": "Introduce your project",
+				"slug": "introduce-your-project",
+				"emojiHTML": "<div>🙌</div>"
+			},
+			"comments": {
+				"totalCount": 2
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsLaI",
+			"number": 4,
+			"title": "Tracking migration and dispersal in large Australian honeyeaters",
+			"body": "I'm a postdoc working in the larger Farine Lab at the Australian National University, where quite a few of us are using BLE devices to study animal movement. More specifically, my work revolves around using smaller, <5g BLE tags to track the movements of migratory and nomadic passerines across several populations in eastern Australia. Our primary focal species are Noisy friarbirds and Red wattlebirds, and most of our tracking is centered on Canberra, but we also work with other large honeyeaters and other migratory passerines (e.g. Olive-backed orioles) at sites ranging from urban areas to farmlands to national parks. As part of this project, I've been helping Damien Farine to prototype and miniaturize a solar-powered version of our BLE tags (modeled by our birds below). Ultimately, these development efforts are aimed at expanding the species that can be tracked while also removing the time constraints that comes with a fixed battery life, thus opening the door to long-term studies of behaviors that can take months or years to play out.\n\n![Triptych_solar_BLE.png](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797466589839-Triptych_solar_BLE.png)\n",
+			"createdAt": "2026-12-17T00:17:54Z",
+			"upvoteCount": 2,
+			"author": {
+				"login": "jklarevas",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/73348838?u=990750c39632846808571bb5c50be6b6425d1576&v=4",
+				"url": "https://github.com/jklarevas"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIX",
+				"name": "Introduce your project",
+				"slug": "introduce-your-project",
+				"emojiHTML": "<div>🙌</div>"
+			},
+			"comments": {
+				"totalCount": 0
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsI4Z",
+			"number": 3,
+			"title": "Small Mammal Movement and Disease",
+			"body": "Hi, my name is Austin Nash, and I'm a PhD student at Oregon State University. I want to use BLE tags and a series of base stations to continuously track the movement of voles and deer mice. I'm hoping to use the 1.5 gram and hopefully less than 1 gram versions of these tags with a series of base stations; then use triangulation based on signal strength of these base stations to get continuous movement data. This data will hopefully be integrated into an open population spatial capture-recapture framework. Additionally, I am very interested in territory arrangement and territory relocation during population turnover in these voles, and I think these tags could be a very useful way to better delineate the territories of individual voles. Currently, I am estimating territory location and size using sparse spatial capture recapture data. The small mammals I work in have very small home ranges, so my entire state space is about 40 meters by 40 meters, allowing me to take a LiDAR scan of the entire state space every single month to reconstruct the 3D structure of the landscape and thus the quality of territories. If I can get continuous movement data from these BLE tags, I would love to take this movement data and overlay it with my LiDAR scans to get movement speeds and trajectories as a function of vegetation structure. Lastly, with enough individuals tagged I would be able to estimate contact rates between individuals, which would be useful in the disease transmission models I am developing. Lastly, I am just very excited by the potential of this technology!",
+			"createdAt": "2026-12-16T04:36:03Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "AustinNashSci",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/130424751?u=4c2605f81f9faa5c62336487185a179f6d9ee7da&v=4",
+				"url": "https://github.com/AustinNashSci"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIX",
+				"name": "Introduce your project",
+				"slug": "introduce-your-project",
+				"emojiHTML": "<div>🙌</div>"
+			},
+			"comments": {
+				"totalCount": 1
+			}
+		},
+		{
+			"id": "D_kwDOWT6hQc4AsGYU",
+			"number": 1,
+			"title": "Find out more about our different tag types",
+			"body": "We're working hard to increase the availability of different tags that we have available to suit different species and projects. I've made a page on my website that has some basic information to start with. I'll work to update this as new options become available. If you have any questions, just write in the Q&A.\n\nHere's the webpage: https://sites.google.com/site/drfarine/ble-tags\n\nOn that page is a nice image of the different tag and mounting options that we're currently working with:\n\n![description](https://github.com/damienfarine/BLE_community_forum/blob/main/images/tags_2026_12.png?raw=true)",
+			"createdAt": "2026-12-15T05:03:02Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "damienfarine",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/2998012?u=8216bb53cbc9447dd47030c19fae5b7bcc4d6e56&v=4",
+				"url": "https://github.com/damienfarine"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIT",
+				"name": "Announcements",
+				"slug": "announcements",
+				"emojiHTML": "<div>📣</div>"
+			},
+			"comments": {
+				"totalCount": 0
+			}
+		}
+	]
+}

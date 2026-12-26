@@ -1,0 +1,239 @@
+{
+	"id": "D_kwDOWT6hQc4AsMmN",
+	"number": 5,
+	"title": "Feral pigeons",
+	"body": "Hi all,\n\nI'm Bram Vanden Broecke, a postdoc affiliated with Ghent University and the University of Antwerp in Belgium. My research sits within disease and behavioural ecology and focuses on how individual host characteristics shape pathogen transmission.\n\nAt the moment I'm focussing on urban wildlife and pathogen transmission in the city, using the beautiful, and often misunderstood, feral pigeon as a model system.\n\nThe BLE tags allowed us follow the fine-scale movements of feral pigeons across Antwerp with great precision and detail over long periods, which has been amazing. So far we have tagged more than 90 pigeons and the tags are performing really well. While rock pigeons are famous for their homing ability, our results show that (in Antwerp at least) they mostly stick to their own square and rarely move away from it. This means contact between pigeons from different squares is probably quite uncommon which slows transmission.\n\nNext we're planning to trap and tag other common and less common urban birds with these tags. Hopefully this will help us uncover a hidden transmission network across the city and beyond.\n\nLooking forward to learning from everyone's experiences!\n\n\nBest,\nBram\n\n![1791384185-duif-met-rugzak-aan-klaar-om-terug-vrijgelaten-te-worden.jpg](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797502862625-1791384185-duif-met-rugzak-aan-klaar-om-terug-vrijgelaten-te-worden.jpg)\n",
+	"bodyHTML": "<p dir=\"auto\">Hi all,</p>\n<p dir=\"auto\">I'm Bram Vanden Broecke, a postdoc affiliated with Ghent University and the University of Antwerp in Belgium. My research sits within disease and behavioural ecology and focuses on how individual host characteristics shape pathogen transmission.</p>\n<p dir=\"auto\">At the moment I'm focussing on urban wildlife and pathogen transmission in the city, using the beautiful, and often misunderstood, feral pigeon as a model system.</p>\n<p dir=\"auto\">The BLE tags allowed us follow the fine-scale movements of feral pigeons across Antwerp with great precision and detail over long periods, which has been amazing. So far we have tagged more than 90 pigeons and the tags are performing really well. While rock pigeons are famous for their homing ability, our results show that (in Antwerp at least) they mostly stick to their own square and rarely move away from it. This means contact between pigeons from different squares is probably quite uncommon which slows transmission.</p>\n<p dir=\"auto\">Next we're planning to trap and tag other common and less common urban birds with these tags. Hopefully this will help us uncover a hidden transmission network across the city and beyond.</p>\n<p dir=\"auto\">Looking forward to learning from everyone's experiences!</p>\n<p dir=\"auto\">Best,<br>\nBram</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://camo.githubusercontent.com/3cb266b8ba9460db0688aead1814f41ad42b0eeffbe9ede52e4da9af85be7340/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373530323836323632352d313739313338343138352d647569662d6d65742d7275677a616b2d61616e2d6b6c6161722d6f6d2d74657275672d7672696a67656c6174656e2d74652d776f7264656e2e6a7067\"><img src=\"https://camo.githubusercontent.com/3cb266b8ba9460db0688aead1814f41ad42b0eeffbe9ede52e4da9af85be7340/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373530323836323632352d313739313338343138352d647569662d6d65742d7275677a616b2d61616e2d6b6c6161722d6f6d2d74657275672d7672696a67656c6174656e2d74652d776f7264656e2e6a7067\" alt=\"1791384185-duif-met-rugzak-aan-klaar-om-terug-vrijgelaten-te-worden.jpg\" data-canonical-src=\"https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797502862625-1791384185-duif-met-rugzak-aan-klaar-om-terug-vrijgelaten-te-worden.jpg\" style=\"max-width: 100%;\"></a></p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/5",
+	"createdAt": "2026-12-17T10:21:33Z",
+	"lastEditedAt": null,
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "Bram-Vanden-Broecke",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/135970801?v=4",
+		"url": "https://github.com/Bram-Vanden-Broecke"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIX",
+		"name": "Introduce your project",
+		"slug": "introduce-your-project",
+		"emojiHTML": "<div>🙌</div>",
+		"description": "Tell us about how you're using BLE beacons in your research and how it's going!",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 1
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 2,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": [
+			{
+				"id": "DC_kwDOWT6hQc4BORpi",
+				"bodyHTML": "<p dir=\"auto\">Look forward to learn more about your project and exchange ideas and experiences! There are also some feral pigeons tagged in Singapore.</p>",
+				"createdAt": "2026-12-18T15:21:06Z",
+				"isAnswer": false,
+				"author": {
+					"login": "chanyingchi",
+					"avatarUrl": "https://avatars.githubusercontent.com/u/62597100?u=466353429f85e4a66567d54d0db432b2c1e82ee3&v=4",
+					"url": "https://github.com/chanyingchi"
+				},
+				"reactionGroups": [
+					{
+						"content": "THUMBS_UP",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "THUMBS_DOWN",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "LAUGH",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HOORAY",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "CONFUSED",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HEART",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "ROCKET",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "EYES",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					}
+				],
+				"replies": {
+					"totalCount": 0,
+					"nodes": []
+				}
+			},
+			{
+				"id": "DC_kwDOWT6hQc4BOlew",
+				"bodyHTML": "<p dir=\"auto\">Hi Bram, thanks for sharing your project and your experience with the BLE tags! I'm working too at the edge between movement and disease ecology, yet not a flying species...but wild boar:). I'm currently discussing now with Damien about the possibility to test BLE tag for this species. Curious to see what we can obtain in urban context with a large mammal. I wanted to ask you two things:</p>\n<ul dir=\"auto\">\n<li>prior to deploying the tags on pigeon, did you do some 'dummy test', i.e. walking around in areas where you planned trapping pigeons and where pigeon usually are to check whether you'd have network coverage? I'm wondering whether we should to that in the cities we planned to track wild boar to have an a priori sense of the available network (even if of course we know it is variable and human presence dependent...)</li>\n<li>I see on the picture you attached you have a nice casing with the Antwerp University logo:). Did you make your own casing, and would you have any recommendations how best to proceed (I would go for the large battery (6g) tag).</li>\n</ul>\n<p dir=\"auto\">Thank you in advance, success in your project and happy end of year! Kevin</p>",
+				"createdAt": "2026-12-21T16:48:24Z",
+				"isAnswer": false,
+				"author": {
+					"login": "morellek",
+					"avatarUrl": "https://avatars.githubusercontent.com/u/38642291?u=2fe03a122f443250dfaacd5f8d8dd7ad0d21fd4a&v=4",
+					"url": "https://github.com/morellek"
+				},
+				"reactionGroups": [
+					{
+						"content": "THUMBS_UP",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "THUMBS_DOWN",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "LAUGH",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HOORAY",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "CONFUSED",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HEART",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "ROCKET",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "EYES",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					}
+				],
+				"replies": {
+					"totalCount": 0,
+					"nodes": []
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,77 @@
+{
+	"archivedAt": "2026-12-26T21:24:43.440Z",
+	"categories": [
+		{
+			"id": "DIC_kwDOWT6hQc4DNgIT",
+			"name": "Announcements",
+			"slug": "announcements",
+			"emojiHTML": "<div>📣</div>",
+			"description": "Updates from maintainers",
+			"isAnswerable": false
+		},
+		{
+			"id": "DIC_kwDOWT6hQc4DNgJP",
+			"name": "Developments and solutions",
+			"slug": "developments-and-solutions",
+			"emojiHTML": "<div>🎱</div>",
+			"description": "Share information on a breakthrough and solutions that could help others",
+			"isAnswerable": false
+		},
+		{
+			"id": "DIC_kwDOWT6hQc4DNgIU",
+			"name": "General",
+			"slug": "general",
+			"emojiHTML": "<div>💬</div>",
+			"description": "Ask general questions about the use of BLE in research",
+			"isAnswerable": false
+		},
+		{
+			"id": "DIC_kwDOWT6hQc4DNgIW",
+			"name": "Ideas and requests",
+			"slug": "ideas-and-requests",
+			"emojiHTML": "<div>💡</div>",
+			"description": "Share ideas for new features",
+			"isAnswerable": false
+		},
+		{
+			"id": "DIC_kwDOWT6hQc4DNgIX",
+			"name": "Introduce your project",
+			"slug": "introduce-your-project",
+			"emojiHTML": "<div>🙌</div>",
+			"description": "Tell us about how you're using BLE beacons in your research and how it's going!",
+			"isAnswerable": false
+		},
+		{
+			"id": "DIC_kwDOWT6hQc4DNgIV",
+			"name": "Q&A",
+			"slug": "q-a",
+			"emojiHTML": "<div>🙏</div>",
+			"description": "Ask the community for help",
+			"isAnswerable": true
+		}
+	],
+	"pinned": [
+		{
+			"id": "D_kwDOWT6hQc4AsGYU",
+			"number": 1,
+			"title": "Find out more about our different tag types",
+			"body": "We're working hard to increase the availability of different tags that we have available to suit different species and projects. I've made a page on my website that has some basic information to start with. I'll work to update this as new options become available. If you have any questions, just write in the Q&A.\n\nHere's the webpage: https://sites.google.com/site/drfarine/ble-tags\n\nOn that page is a nice image of the different tag and mounting options that we're currently working with:\n\n![description](https://github.com/damienfarine/BLE_community_forum/blob/main/images/tags_2026_12.png?raw=true)",
+			"createdAt": "2026-12-15T05:03:02Z",
+			"upvoteCount": 1,
+			"author": {
+				"login": "damienfarine",
+				"avatarUrl": "https://avatars.githubusercontent.com/u/2998012?u=8216bb53cbc9447dd47030c19fae5b7bcc4d6e56&v=4",
+				"url": "https://github.com/damienfarine"
+			},
+			"category": {
+				"id": "DIC_kwDOWT6hQc4DNgIT",
+				"name": "Announcements",
+				"slug": "announcements",
+				"emojiHTML": "<div>📣</div>"
+			},
+			"comments": {
+				"totalCount": 0
+			}
+		}
+	]
+}
