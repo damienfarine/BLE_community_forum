@@ -1,0 +1,92 @@
+{
+	"id": "D_kwDOWT6hQc4AsPl6",
+	"number": 7,
+	"title": "Javan Myna in Singapore",
+	"body": "Hi everyone! I am Ginny Chan from Nanyang Technological University in Singapore. We've been using the BLE tags to track Javan Myna  (Acridotheres javanicus) in Singapore. This species is invasive in Singapore, but actually it is listed as 'Vulnerable' in the IUCN Red List as it is under intense pressure of trapping for cage-bird trade in its native range of Java and Bali. We hope our work can provide useful information for managing the population in Singapore, and learn more about the movement ecology of these intelligent birds!\n\n![Grey-Red.jpg](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797606703774-Grey-Red.jpg)\n",
+	"bodyHTML": "<p dir=\"auto\">Hi everyone! I am Ginny Chan from Nanyang Technological University in Singapore. We've been using the BLE tags to track Javan Myna  (Acridotheres javanicus) in Singapore. This species is invasive in Singapore, but actually it is listed as 'Vulnerable' in the IUCN Red List as it is under intense pressure of trapping for cage-bird trade in its native range of Java and Bali. We hope our work can provide useful information for managing the population in Singapore, and learn more about the movement ecology of these intelligent birds!</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://camo.githubusercontent.com/cfd8439b1d50d887a77a3ec2969bad3e6e30cb91df9a95148285b155b48653af/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373630363730333737342d477265792d5265642e6a7067\"><img src=\"https://camo.githubusercontent.com/cfd8439b1d50d887a77a3ec2969bad3e6e30cb91df9a95148285b155b48653af/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373630363730333737342d477265792d5265642e6a7067\" alt=\"Grey-Red.jpg\" data-canonical-src=\"https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797606703774-Grey-Red.jpg\" style=\"max-width: 100%;\"></a></p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/7",
+	"createdAt": "2026-12-18T15:11:55Z",
+	"lastEditedAt": "2026-12-18T15:13:30Z",
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "chanyingchi",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/62597100?u=466353429f85e4a66567d54d0db432b2c1e82ee3&v=4",
+		"url": "https://github.com/chanyingchi"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIX",
+		"name": "Introduce your project",
+		"slug": "introduce-your-project",
+		"emojiHTML": "<div>🙌</div>",
+		"description": "Tell us about how you're using BLE beacons in your research and how it's going!",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 0,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": []
+	}
+}

@@ -1,0 +1,235 @@
+{
+	"id": "D_kwDOWT6hQc4AsVYy",
+	"number": 9,
+	"title": "Tracking white-winged choughs in urban and non-urban habitats",
+	"body": "Hi everyone, I am Brendah Nyaguthii Nyagah, a PhD student in the Farine lab studying the non-breeding social behaviour of the white-winged choughs and the carry-over effects into the breeding season. I use the 4.6 g BLE tags with the CR20232 coin battery. With the data, I can estimate the home range area of the choughs and also measure their association rates across different seasons.\n\nAs the first PhD student in the lab, I started using the tags in 2024 by gluing them on the back of the choughs, but they did not last long. 50% of the tags fell off within the first three months, and hence, I was not able to answer the questions I intended to in my first season. This method of attachment may be convenient if you are only interested in short-term data collection. In the second season, I adopted the leg-loop harness method to deploy the tags as shown in Figure A below. The harness is made from Teflon ribbon with an elastic band inside. 20+ months later, the tags are still on the choughs and collecting data.\n\nSince I am interested in their social associations in different environments (urban and non-urban), we put up fixed commercial gateways in the nature reserves to collect data where phone or receiver coverage is limited. The locations for deployment are based on roosting sites, nesting sites during the breeding season, and areas where the choughs have been observed to gather and forage together. I deploy them 10 m above ground, and any chough with a tag that is within a 150 -m radius of the gateway can be detected. The gateways are charged using power banks, and I replace them every 10 days (see Figure B). The data is stored on a microSD card, and I save the data on the laptop in the field or replace the SD card with a blank one.\n\nThe casings for the BLE tags were made using the Blender 4.0 software. If you want to use similar casings for the tags, please contact me via email (Brendah.Nyagah@anu.edu.au), and I will send you the STL files. I am also happy to answer more questions in relation to deployment of the gateways in the field.\n\n![Harness and Gateway.png](https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797827028538-Harness_and_Gateway.png)\n",
+	"bodyHTML": "<p dir=\"auto\">Hi everyone, I am Brendah Nyaguthii Nyagah, a PhD student in the Farine lab studying the non-breeding social behaviour of the white-winged choughs and the carry-over effects into the breeding season. I use the 4.6 g BLE tags with the CR20232 coin battery. With the data, I can estimate the home range area of the choughs and also measure their association rates across different seasons.</p>\n<p dir=\"auto\">As the first PhD student in the lab, I started using the tags in 2024 by gluing them on the back of the choughs, but they did not last long. 50% of the tags fell off within the first three months, and hence, I was not able to answer the questions I intended to in my first season. This method of attachment may be convenient if you are only interested in short-term data collection. In the second season, I adopted the leg-loop harness method to deploy the tags as shown in Figure A below. The harness is made from Teflon ribbon with an elastic band inside. 20+ months later, the tags are still on the choughs and collecting data.</p>\n<p dir=\"auto\">Since I am interested in their social associations in different environments (urban and non-urban), we put up fixed commercial gateways in the nature reserves to collect data where phone or receiver coverage is limited. The locations for deployment are based on roosting sites, nesting sites during the breeding season, and areas where the choughs have been observed to gather and forage together. I deploy them 10 m above ground, and any chough with a tag that is within a 150 -m radius of the gateway can be detected. The gateways are charged using power banks, and I replace them every 10 days (see Figure B). The data is stored on a microSD card, and I save the data on the laptop in the field or replace the SD card with a blank one.</p>\n<p dir=\"auto\">The casings for the BLE tags were made using the Blender 4.0 software. If you want to use similar casings for the tags, please contact me via email (<a href=\"mailto:Brendah.Nyagah@anu.edu.au\">Brendah.Nyagah@anu.edu.au</a>), and I will send you the STL files. I am also happy to answer more questions in relation to deployment of the gateways in the field.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://camo.githubusercontent.com/a1c47421348eabb50a15ebe7675945e6423fab7331d9d8f1d4f02c8bd1da181d/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373832373032383533382d4861726e6573735f616e645f476174657761792e706e67\"><img src=\"https://camo.githubusercontent.com/a1c47421348eabb50a15ebe7675945e6423fab7331d9d8f1d4f02c8bd1da181d/68747470733a2f2f7075622d61323233356139663734623434653632396263366532383539613132653332392e72322e6465762f313739373832373032383533382d4861726e6573735f616e645f476174657761792e706e67\" alt=\"Harness and Gateway.png\" data-canonical-src=\"https://pub-a2235a9f74b44e629bc6e2859a12e329.r2.dev/1797827028538-Harness_and_Gateway.png\" style=\"max-width: 100%;\"></a></p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/9",
+	"createdAt": "2026-12-21T04:31:39Z",
+	"lastEditedAt": null,
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "Brendah-NN",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/369702197?v=4",
+		"url": "https://github.com/Brendah-NN"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIX",
+		"name": "Introduce your project",
+		"slug": "introduce-your-project",
+		"emojiHTML": "<div>🙌</div>",
+		"description": "Tell us about how you're using BLE beacons in your research and how it's going!",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 1,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": [
+			{
+				"id": "DC_kwDOWT6hQc4BOjpy",
+				"bodyHTML": "<p dir=\"auto\">Hi Brendan, nice project, thanks for sharing your experience! I'm currently preparing some tests of the 4.6 tags for wild boar, my species of interest:). 'Slightly' larger than the chough, yet when I see your casing I think it could well match for wild boar as well, as in first instance the plan would be to glue it on a livestock earmark (though eventually I wish to have an attachment system independent of the livestock earmark). So I would be definitely interested in exchanging with you whether you think your casing design could fit for wild boar. I would also be interest by the commercial solution you used for your gateways (brand, price), as some projects are also taking place in more remote environment. I'll send you an email, thanks!</p>",
+				"createdAt": "2026-12-21T11:08:24Z",
+				"isAnswer": false,
+				"author": {
+					"login": "morellek",
+					"avatarUrl": "https://avatars.githubusercontent.com/u/38642291?u=2fe03a122f443250dfaacd5f8d8dd7ad0d21fd4a&v=4",
+					"url": "https://github.com/morellek"
+				},
+				"reactionGroups": [
+					{
+						"content": "THUMBS_UP",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 1
+						}
+					},
+					{
+						"content": "THUMBS_DOWN",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "LAUGH",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HOORAY",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "CONFUSED",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HEART",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "ROCKET",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "EYES",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					}
+				],
+				"replies": {
+					"totalCount": 1,
+					"nodes": [
+						{
+							"id": "DC_kwDOWT6hQc4BOm1v",
+							"bodyHTML": "<p dir=\"auto\">Brendah I meant (sorry...)</p>",
+							"createdAt": "2026-12-21T21:35:10Z",
+							"author": {
+								"login": "morellek",
+								"avatarUrl": "https://avatars.githubusercontent.com/u/38642291?u=2fe03a122f443250dfaacd5f8d8dd7ad0d21fd4a&v=4",
+								"url": "https://github.com/morellek"
+							},
+							"reactionGroups": [
+								{
+									"content": "THUMBS_UP",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "THUMBS_DOWN",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "LAUGH",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "HOORAY",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "CONFUSED",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "HEART",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "ROCKET",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								},
+								{
+									"content": "EYES",
+									"viewerHasReacted": false,
+									"reactors": {
+										"totalCount": 0
+									}
+								}
+							]
+						}
+					]
+				}
+			}
+		]
+	}
+}

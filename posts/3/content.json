@@ -1,0 +1,166 @@
+{
+	"id": "D_kwDOWT6hQc4AsI4Z",
+	"number": 3,
+	"title": "Small Mammal Movement and Disease",
+	"body": "Hi, my name is Austin Nash, and I'm a PhD student at Oregon State University. I want to use BLE tags and a series of base stations to continuously track the movement of voles and deer mice. I'm hoping to use the 1.5 gram and hopefully less than 1 gram versions of these tags with a series of base stations; then use triangulation based on signal strength of these base stations to get continuous movement data. This data will hopefully be integrated into an open population spatial capture-recapture framework. Additionally, I am very interested in territory arrangement and territory relocation during population turnover in these voles, and I think these tags could be a very useful way to better delineate the territories of individual voles. Currently, I am estimating territory location and size using sparse spatial capture recapture data. The small mammals I work in have very small home ranges, so my entire state space is about 40 meters by 40 meters, allowing me to take a LiDAR scan of the entire state space every single month to reconstruct the 3D structure of the landscape and thus the quality of territories. If I can get continuous movement data from these BLE tags, I would love to take this movement data and overlay it with my LiDAR scans to get movement speeds and trajectories as a function of vegetation structure. Lastly, with enough individuals tagged I would be able to estimate contact rates between individuals, which would be useful in the disease transmission models I am developing. Lastly, I am just very excited by the potential of this technology!",
+	"bodyHTML": "<p dir=\"auto\">Hi, my name is Austin Nash, and I'm a PhD student at Oregon State University. I want to use BLE tags and a series of base stations to continuously track the movement of voles and deer mice. I'm hoping to use the 1.5 gram and hopefully less than 1 gram versions of these tags with a series of base stations; then use triangulation based on signal strength of these base stations to get continuous movement data. This data will hopefully be integrated into an open population spatial capture-recapture framework. Additionally, I am very interested in territory arrangement and territory relocation during population turnover in these voles, and I think these tags could be a very useful way to better delineate the territories of individual voles. Currently, I am estimating territory location and size using sparse spatial capture recapture data. The small mammals I work in have very small home ranges, so my entire state space is about 40 meters by 40 meters, allowing me to take a LiDAR scan of the entire state space every single month to reconstruct the 3D structure of the landscape and thus the quality of territories. If I can get continuous movement data from these BLE tags, I would love to take this movement data and overlay it with my LiDAR scans to get movement speeds and trajectories as a function of vegetation structure. Lastly, with enough individuals tagged I would be able to estimate contact rates between individuals, which would be useful in the disease transmission models I am developing. Lastly, I am just very excited by the potential of this technology!</p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/3",
+	"createdAt": "2026-12-16T04:36:03Z",
+	"lastEditedAt": null,
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "AustinNashSci",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/130424751?u=4c2605f81f9faa5c62336487185a179f6d9ee7da&v=4",
+		"url": "https://github.com/AustinNashSci"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIX",
+		"name": "Introduce your project",
+		"slug": "introduce-your-project",
+		"emojiHTML": "<div>🙌</div>",
+		"description": "Tell us about how you're using BLE beacons in your research and how it's going!",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 1
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 1,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": [
+			{
+				"id": "DC_kwDOWT6hQc4BOARS",
+				"bodyHTML": "<p dir=\"auto\">Hi Austin. Thanks for writing! It sounds like a really neat project you're working on. Your questions are topics that I think a lot about myself.</p>\n<p dir=\"auto\">I think that you'd find BLE would be quite tricky for your application. Firstly, the tags I am developing are aimed for much larger movements because they get the position data from mobile phones, so the error can be c. 150 m (on larger tags, smaller on smaller tags). Triangulation is theoretically possible, but one challenge is that the signal power (which you use to estimate relative distance between receivers) is dependent on the orientation of the antenna. This means that a tag in the same place can look like it moves around whereas it's just rotating on the same spot.</p>\n<p dir=\"auto\">There are likely commercial or non-commercial solutions that can work at the scale of your study, but that's a bit outside my area of expertise.</p>\n<p dir=\"auto\">You can probably try this yourself by building a simple bluetooth receiver (e.g. on an ESP32, there's lots of instructions on the internet) and using any off-the-shelf beacon. The receiver will just log all BLE signals, and you can then subset out (or filter before logging) your own beacon. When I tested some myself I was just outputting the signal to the screen, so you could easily see how the power changes as you move the tag closer or further away from the receiver, and as you rotate it around (both the tag on the same spot and the tag in a circle around the receiver).</p>\n<p dir=\"auto\">I hope that this helps! Please share what you find with us in the future.</p>",
+				"createdAt": "2026-12-16T09:56:03Z",
+				"isAnswer": false,
+				"author": {
+					"login": "damienfarine",
+					"avatarUrl": "https://avatars.githubusercontent.com/u/2998012?u=8216bb53cbc9447dd47030c19fae5b7bcc4d6e56&v=4",
+					"url": "https://github.com/damienfarine"
+				},
+				"reactionGroups": [
+					{
+						"content": "THUMBS_UP",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "THUMBS_DOWN",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "LAUGH",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HOORAY",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "CONFUSED",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HEART",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "ROCKET",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "EYES",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					}
+				],
+				"replies": {
+					"totalCount": 0,
+					"nodes": []
+				}
+			}
+		]
+	}
+}

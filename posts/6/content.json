@@ -1,0 +1,239 @@
+{
+	"id": "D_kwDOWT6hQc4AsNwz",
+	"number": 6,
+	"title": "Android compatibility and activity data",
+	"body": "Hi,\n\nI'm working on wild boar movement ecology and am considering BLE tags for several projects tracking wild boar in urban environments. I have two questions/ideas (wouldn't dare to claim them as 'requests';)):\n\n1. To what extent could the devices support alternative or complementary solutions to Find My? Could we add something similar for Android, such as an independent app that could be promoted for citizen science or among stakeholders active in the field (e.g. hunters and foresters in the wild boar case), to increase the number of detection nodes and coverage?\n\n2. Alongside location data, I'm also interested in activity data from accelerometers. Could future developments include collecting and retrieving other types of data, for example simple activity summaries calculated onboard?\n\nThanks for making BLE tags accessible and for starting this community!\n\nKevin Morelle",
+	"bodyHTML": "<p dir=\"auto\">Hi,</p>\n<p dir=\"auto\">I'm working on wild boar movement ecology and am considering BLE tags for several projects tracking wild boar in urban environments. I have two questions/ideas (wouldn't dare to claim them as 'requests';)):</p>\n<ol dir=\"auto\">\n<li>\n<p dir=\"auto\">To what extent could the devices support alternative or complementary solutions to Find My? Could we add something similar for Android, such as an independent app that could be promoted for citizen science or among stakeholders active in the field (e.g. hunters and foresters in the wild boar case), to increase the number of detection nodes and coverage?</p>\n</li>\n<li>\n<p dir=\"auto\">Alongside location data, I'm also interested in activity data from accelerometers. Could future developments include collecting and retrieving other types of data, for example simple activity summaries calculated onboard?</p>\n</li>\n</ol>\n<p dir=\"auto\">Thanks for making BLE tags accessible and for starting this community!</p>\n<p dir=\"auto\">Kevin Morelle</p>",
+	"url": "https://github.com/damienfarine/BLE_community_forum/discussions/6",
+	"createdAt": "2026-12-17T21:33:17Z",
+	"lastEditedAt": null,
+	"upvoteCount": 1,
+	"viewerHasUpvoted": false,
+	"locked": false,
+	"author": {
+		"login": "morellek",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/38642291?u=2fe03a122f443250dfaacd5f8d8dd7ad0d21fd4a&v=4",
+		"url": "https://github.com/morellek"
+	},
+	"category": {
+		"id": "DIC_kwDOWT6hQc4DNgIW",
+		"name": "Ideas and requests",
+		"slug": "ideas-and-requests",
+		"emojiHTML": "<div>💡</div>",
+		"description": "Share ideas for new features",
+		"isAnswerable": false
+	},
+	"reactionGroups": [
+		{
+			"content": "THUMBS_UP",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "THUMBS_DOWN",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "LAUGH",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HOORAY",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "CONFUSED",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "HEART",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "ROCKET",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		},
+		{
+			"content": "EYES",
+			"viewerHasReacted": false,
+			"reactors": {
+				"totalCount": 0
+			}
+		}
+	],
+	"comments": {
+		"totalCount": 2,
+		"pageInfo": {
+			"endCursor": null,
+			"hasNextPage": false
+		},
+		"nodes": [
+			{
+				"id": "DC_kwDOWT6hQc4BON_e",
+				"bodyHTML": "<p dir=\"auto\">Hi Kevin,</p>\n<p dir=\"auto\">I'm very excited about the use of BLE tags to track wild boar in urban environments. They should be perfect for this species.</p>\n<p dir=\"auto\">These are excellent questions and I think others will be keen to read about this too.</p>\n<p dir=\"auto\">Regarding Android--the issue here is that these 'Find My' processes are hardware rather than software based. Hence, the Samsung system is different to the Pixel one, and there's no generic Android one. I have developed a tag that works on both Pixel and Apple, but the market share of pixels makes it marginally worthwhile.</p>\n<p dir=\"auto\">One solution, as you suggest, is an app. And this can be done very easily. One of our colleagues in Switzerland (Ramon) has actually built an app that allows us to scan for known nearby tags. You could easily build an app that queries a repository of tag identities, scans for them, and then transmits the data. The trick is that the users would probably need to have the app open (I don't know about running processes like this in the background). This is not something I would be looking at doing myself, but I suspect you could find a platform online that would generate something like this quite easily.</p>\n<p dir=\"auto\">Accelerometers are something that I've put a lot of thought into as well. I'm working with a company that might be able to produce such a tag. What it would actually be is an accelerometer tag that also transmits find my advertisements. The two systems would work largely independently, in that you'd have to find the animal to retrieve the accelerometer data (as you say, likely a summary), but finding the animal would of course be greatly simplified by the find my data. My current priority will be to get tag weights down so that we can track smaller birds, but maybe in the next year or so I might be able to work out an accelerometer solution as well. It's definitely on the agenda.</p>\n<p dir=\"auto\">I hope that these answer your questions. Please don't hesitate to come back to me if anything else comes up (or if you want more clarifications).</p>\n<p dir=\"auto\">All the best,<br>\nDamien</p>",
+				"createdAt": "2026-12-18T04:33:48Z",
+				"isAnswer": false,
+				"author": {
+					"login": "damienfarine",
+					"avatarUrl": "https://avatars.githubusercontent.com/u/2998012?u=8216bb53cbc9447dd47030c19fae5b7bcc4d6e56&v=4",
+					"url": "https://github.com/damienfarine"
+				},
+				"reactionGroups": [
+					{
+						"content": "THUMBS_UP",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "THUMBS_DOWN",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "LAUGH",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HOORAY",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "CONFUSED",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HEART",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "ROCKET",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "EYES",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					}
+				],
+				"replies": {
+					"totalCount": 0,
+					"nodes": []
+				}
+			},
+			{
+				"id": "DC_kwDOWT6hQc4BOjr0",
+				"bodyHTML": "<p dir=\"auto\">Thanks for your detailed reply Damien, that sounds all encouraging! I would definitely be keen to be in touch with your colleague Ramon, as the independent App solution is probably something that could 'easily' be implemented in one of the area (military) we plan to track wild boar. The App users in that case would be foresters, hunters, soldiers using the area, and they are generally really enthusiast in participating into research projects.<br>\nBest,<br>\nKevin</p>",
+				"createdAt": "2026-12-21T11:15:28Z",
+				"isAnswer": false,
+				"author": {
+					"login": "morellek",
+					"avatarUrl": "https://avatars.githubusercontent.com/u/38642291?u=2fe03a122f443250dfaacd5f8d8dd7ad0d21fd4a&v=4",
+					"url": "https://github.com/morellek"
+				},
+				"reactionGroups": [
+					{
+						"content": "THUMBS_UP",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "THUMBS_DOWN",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "LAUGH",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HOORAY",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "CONFUSED",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "HEART",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "ROCKET",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					},
+					{
+						"content": "EYES",
+						"viewerHasReacted": false,
+						"reactors": {
+							"totalCount": 0
+						}
+					}
+				],
+				"replies": {
+					"totalCount": 0,
+					"nodes": []
+				}
+			}
+		]
+	}
+}
